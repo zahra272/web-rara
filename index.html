@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Website</title>
+
+    <!-- FONT AWESOME ICON -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #1f2937;
+        }
+
+        /* ================= NAVBAR ================= */
+        header {
+            background: #0f172a;
+            padding: 20px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #38bdf8;
+            font-size: 26px;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* ================= HERO ================= */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(135deg, #0f172a, #1e3a8a);
+            display: flex;
+            align-items: center;
+            padding: 0 80px;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero i {
+            font-size: 60px;
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #cbd5f5;
+        }
+
+        .hero button {
+            background: #38bdf8;
+            color: #0f172a;
+            border: none;
+            padding: 14px 32px;
+            font-size: 16px;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        /* ================= SECTION ================= */
+        section {
+            padding: 90px 80px;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .title h3 {
+            font-size: 34px;
+        }
+
+        .title p {
+            color: #6b7280;
+        }
+
+        /* ================= ABOUT ================= */
+        .about {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .about-box {
+            background: white;
+            padding: 40px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+        }
+
+        .about-box i {
+            font-size: 50px;
+            color: #6366f1;
+            margin-bottom: 20px;
+        }
+
+        /* ================= SERVICES ================= */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 15px 25px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-card i {
+            font-size: 45px;
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        /* ================= STATS ================= */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-box {
+            background: #0f172a;
+            color: white;
+            padding: 40px;
+            border-radius: 18px;
+        }
+
+        .stat-box i {
+            font-size: 40px;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .stat-box h4 {
+            font-size: 32px;
+        }
+
+        /* ================= CTA ================= */
+        .cta {
+            background: linear-gradient(135deg, #38bdf8, #6366f1);
+            color: white;
+            padding: 80px 40px;
+            border-radius: 25px;
+            text-align: center;
+        }
+
+        .cta i {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .cta h3 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .cta button {
+            background: white;
+            color: #1e293b;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* ================= FOOTER ================= */
+        footer {
+            background: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero {
+                text-align: center;
+                padding: 0 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <h1><i class="fa-solid fa-cube"></i> WebStudio</h1>
+    <nav>
+        <a href="#">Beranda</a>
+        <a href="#">Tentang</a>
+        <a href="#">Layanan</a>
+        <a href="#">Kontak</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-content">
+        <i class="fa-solid fa-laptop-code"></i>
+        <h2>Website Modern & Profesional</h2>
+        <p>Kami membuat website cepat, ringan, dan responsif menggunakan teknologi terbaik.</p>
+        <button>Mulai Sekarang</button>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section>
+    <div class="title">
+        <h3>Tentang Kami</h3>
+        <p>Kenapa memilih kami?</p>
+    </div>
+
+    <div class="about">
+        <div class="about-box">
+            <i class="fa-solid fa-bolt"></i>
+            <h4>Cepat & Ringan</h4>
+            <p>Website dioptimalkan agar loading cepat dan performa tinggi.</p>
+        </div>
+
+        <div class="about-box">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h4>Aman</h4>
+            <p>Struktur kode rapi dan aman untuk jangka panjang.</p>
+        </div>
+
+        <div class="about-box">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <h4>Responsif</h4>
+            <p>Tampilan optimal di HP, tablet, dan desktop.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section>
+    <div class="title">
+        <h3>Layanan Kami</h3>
+        <p>Apa yang kami tawarkan</p>
+    </div>
+
+    <div class="services">
+        <div class="service-card">
+            <i class="fa-solid fa-palette"></i>
+            <h4>UI/UX Design</h4>
+            <p>Desain modern dan nyaman digunakan.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fa-solid fa-code"></i>
+            <h4>Web Development</h4>
+            <p>Kode bersih dan terstruktur.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fa-solid fa-chart-line"></i>
+            <h4>SEO Friendly</h4>
+            <p>Mudah ditemukan di mesin pencari.</p>
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<section>
+    <div class="stats">
+        <div class="stat-box">
+            <i class="fa-solid fa-users"></i>
+            <h4>120+</h4>
+            <p>Klien</p>
+        </div>
+
+        <div class="stat-box">
+            <i class="fa-solid fa-folder-open"></i>
+            <h4>200+</h4>
+            <p>Proyek</p>
+        </div>
+
+        <div class="stat-box">
+            <i class="fa-solid fa-award"></i>
+            <h4>10+</h4>
+            <p>Penghargaan</p>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section>
+    <div class="cta">
+        <i class="fa-solid fa-rocket"></i>
+        <h3>Siap Memulai Proyek Anda?</h3>
+        <button>Hubungi Kami</button>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 WebStudio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
